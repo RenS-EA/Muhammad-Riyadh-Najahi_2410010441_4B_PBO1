@@ -29,4 +29,9 @@ public class FasilitasIT {
         return konsumsiEnergiPerJam;
     }
 
+    // Metode Polymorphism awal (akan di-override)
+    public double hitungEmisi(double durasiJam) {
+        // Asumsi dasar: 1 kWh = 0.411 kg CO2
+        return durasiJam * konsumsiEnergiPerJam * 0.411;
     }
+}
