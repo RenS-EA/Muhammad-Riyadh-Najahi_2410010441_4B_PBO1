@@ -1,9 +1,9 @@
 package ecobytetracker;
 
-// Konsep Encapsulation & Inheritance (Parent Class)
+//Encapsulation & Inheritance
 public class FasilitasIT {
     private String namaFasilitas;
-    private double konsumsiEnergiPerJam; // dalam kWh
+    private double konsumsiEnergiPerJam;
 
     // Constructor
     public FasilitasIT(String namaFasilitas, double konsumsiEnergiPerJam) {
@@ -29,9 +29,8 @@ public class FasilitasIT {
         return konsumsiEnergiPerJam;
     }
 
-    // Metode Polymorphism awal (akan di-override)
+    // Metode Polymorphism awal
     public double hitungEmisi(double durasiJam) {
-        // Asumsi dasar: 1 kWh = 0.411 kg CO2
         return durasiJam * konsumsiEnergiPerJam * 0.411;
     }
 }

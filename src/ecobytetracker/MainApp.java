@@ -6,7 +6,7 @@ public class MainApp {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         
-        // Polimorfisme: Membuat Object dari Class & Subclass menggunakan Array
+        // Polimorfisme
         FasilitasIT[] daftarFasilitas = new FasilitasIT[2];
         daftarFasilitas[0] = new FasilitasIT("Kantor Cabang Digital", 15.5);
         daftarFasilitas[1] = new PusatData("Server Cloud Utama", 45.0, 1.5);
@@ -19,7 +19,7 @@ public class MainApp {
             boolean inputValid = false;
             double durasi = 0;
 
-            // Error Handling (Mencegah input string/salah format pada angka)
+            // Error Handling
             while (!inputValid) {
                 try {
                     System.out.print("Masukkan durasi operasional fasilitas hari ini (dalam Jam): ");

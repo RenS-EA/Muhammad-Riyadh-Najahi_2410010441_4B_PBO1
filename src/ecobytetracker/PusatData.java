@@ -1,8 +1,8 @@
 package ecobytetracker;
 
-// Konsep Inheritance (Child Class dari FasilitasIT)
+// Inheritance
 public class PusatData extends FasilitasIT {
-    private double faktorEfisiensiServer; // PUE (Power Usage Effectiveness)
+    private double faktorEfisiensiServer;
 
     // Constructor dengan super()
     public PusatData(String namaFasilitas, double konsumsiEnergiPerJam, double faktorEfisiensiServer) {
@@ -13,7 +13,6 @@ public class PusatData extends FasilitasIT {
     // Overriding Method (Polymorphism)
     @Override
     public double hitungEmisi(double durasiJam) {
-        // Perhitungan emisi pusat data melibatkan faktor efisiensi PUE tambahan
         return durasiJam * getKonsumsiEnergiPerJam() * faktorEfisiensiServer * 0.411;
     }
     
